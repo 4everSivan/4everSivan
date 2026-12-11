@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="846" height="110" viewBox="0 0 846 110" role="img" aria-label="Toolbox: Swift, Python, TypeScript, JavaScript, Go, Vue">
+<text x="0" y="45" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#59636e" letter-spacing="1.12">TOOLBOX</text>
+<g transform="translate(0 62)"><rect x="0.5" y="0.5" width="62" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="16" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >Swift</text>
+</g>
+<g transform="translate(0 62)"><rect x="71.5" y="0.5" width="72" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="87" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >Python</text>
+</g>
+<g transform="translate(0 62)"><rect x="152.5" y="0.5" width="94" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="168" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >TypeScript</text>
+</g>
+<g transform="translate(0 62)"><rect x="255.5" y="0.5" width="91" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="271" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >JavaScript</text>
+</g>
+<g transform="translate(0 62)"><rect x="355.5" y="0.5" width="48" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="371" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >Go</text>
+</g>
+<g transform="translate(0 62)"><rect x="412.5" y="0.5" width="54" height="33" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<text x="428" y="22" font-family="Times, 'Times New Roman', serif" font-size="14.5" fill="#1f2328" >Vue</text>
+</g>
+</svg>
