@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="226" viewBox="0 0 282 226" role="img" aria-label="ad-flow">
+<rect x="0.5" y="0.5" width="273" height="213" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<g transform="translate(22 22) scale(1.0000)" fill="none" stroke="#59636e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M8.2 6h7.6"/><path d="M7.3 8l3.5 7.7"/><path d="M16.7 8l-3.5 7.7"/></g>
+<text x="18" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#1f2328" letter-spacing="-0.17">ad-flow</text>
+<text x="18" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#59636e" >An agent development flow</text>
+<text x="18" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#59636e" >driven by document governance.</text>
+<circle cx="23" cy="187" r="5" fill="#3572A5"/>
+<text x="34" y="192" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#59636e" >Python</text>
+</svg>
