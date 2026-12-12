@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="226" viewBox="0 0 282 226" role="img" aria-label="auto_deploy">
-<rect x="16.5" y="0.5" width="273" height="213" rx="5.5" fill="none" stroke="#3d444d"/>
-<g transform="translate(38 22) scale(1.0000)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7 7.25h.01"/><path d="M7 16.75h.01"/><path d="M11 7.25h6"/><path d="M11 16.75h6"/></g>
-<text x="34" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#f0f6fc" letter-spacing="-0.17">auto_deploy</text>
-<text x="34" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >Deploys apps to a</text>
-<text x="34" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >cluster automatically.</text>
-<circle cx="39" cy="187" r="5" fill="#3572A5"/>
-<text x="50" y="192" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#9198a1" >Python</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="202" viewBox="0 0 282 202" role="img" aria-label="auto_deploy">
+<rect x="4.5" y="0.5" width="273" height="189" rx="5.5" fill="none" stroke="#3d444d"/>
+<g transform="translate(26 22) scale(1.0000)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7 7.25h.01"/><path d="M7 16.75h.01"/><path d="M11 7.25h6"/><path d="M11 16.75h6"/></g>
+<text x="22" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#f0f6fc" letter-spacing="-0.17">auto_deploy</text>
+<text x="22" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >Deploys apps to a</text>
+<text x="22" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >cluster automatically.</text>
+<circle cx="27" cy="163" r="5" fill="#3572A5"/>
+<text x="38" y="168" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#9198a1" >Python</text>
 </svg>

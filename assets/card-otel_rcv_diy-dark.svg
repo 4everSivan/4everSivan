@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="226" viewBox="0 0 282 226" role="img" aria-label="otel_rcv_diy">
-<rect x="20.5" y="0.5" width="273" height="213" rx="5.5" fill="none" stroke="#3d444d"/>
-<g transform="translate(42 22) scale(1.0000)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.6"/><path d="M8.8 8.8a4.5 4.5 0 0 0 0 6.4"/><path d="M15.2 8.8a4.5 4.5 0 0 1 0 6.4"/><path d="M6.2 6.2a8.2 8.2 0 0 0 0 11.6"/><path d="M17.8 6.2a8.2 8.2 0 0 1 0 11.6"/></g>
-<text x="38" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#f0f6fc" letter-spacing="-0.17">otel_rcv_diy</text>
-<text x="38" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >A study of how to build an</text>
-<text x="38" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >OpenTelemetry receiver.</text>
-<circle cx="43" cy="187" r="5" fill="#00ADD8"/>
-<text x="54" y="192" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#9198a1" >Go</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="202" viewBox="0 0 282 202" role="img" aria-label="otel_rcv_diy">
+<rect x="8.5" y="0.5" width="273" height="189" rx="5.5" fill="none" stroke="#3d444d"/>
+<g transform="translate(30 22) scale(1.0000)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.6"/><path d="M8.8 8.8a4.5 4.5 0 0 0 0 6.4"/><path d="M15.2 8.8a4.5 4.5 0 0 1 0 6.4"/><path d="M6.2 6.2a8.2 8.2 0 0 0 0 11.6"/><path d="M17.8 6.2a8.2 8.2 0 0 1 0 11.6"/></g>
+<text x="26" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#f0f6fc" letter-spacing="-0.17">otel_rcv_diy</text>
+<text x="26" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >A study of how to build an</text>
+<text x="26" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >OpenTelemetry receiver.</text>
+<circle cx="31" cy="163" r="5" fill="#00ADD8"/>
+<text x="42" y="168" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#9198a1" >Go</text>
 </svg>
