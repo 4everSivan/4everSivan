@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="423" height="160" viewBox="0 0 423 160" role="img" aria-label="generate-governance">
+<rect x="0.5" y="0.5" width="416" height="151" rx="5.5" fill="none" stroke="#3d444d"/>
+<g transform="translate(22 22) scale(1.0000)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h6"/></g>
+<text x="62" y="40" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#f0f6fc" letter-spacing="-0.17">generate-governance</text>
+<text x="18" y="77" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >Reads a codebase and drafts its AI</text>
+<text x="18" y="101" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#9198a1" >governance documents, such as AGENTS.md.</text>
+<circle cx="23" cy="125" r="5" fill="#f1e05a"/>
+<text x="34" y="130" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#9198a1" >JavaScript</text>
+</svg>

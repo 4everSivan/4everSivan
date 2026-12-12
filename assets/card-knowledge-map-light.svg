@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282" height="226" viewBox="0 0 282 226" role="img" aria-label="knowledge-map">
+<rect x="8.5" y="0.5" width="273" height="213" rx="5.5" fill="none" stroke="#d1d9e0"/>
+<g transform="translate(30 22) scale(1.0000)" fill="none" stroke="#59636e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4l6 2 5-2v14l-5 2-6-2-5 2V6z"/><path d="M9 4v14"/><path d="M15 6v14"/></g>
+<text x="26" y="82" font-family="Times, 'Times New Roman', serif" font-size="17" fill="#1f2328" letter-spacing="-0.17">knowledge-map</text>
+<text x="26" y="110" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#59636e" >Turns a codebase and its docs</text>
+<text x="26" y="134" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#59636e" >into a traceable knowledge</text>
+<text x="26" y="158" font-family="Times, 'Times New Roman', serif" font-size="15" fill="#59636e" >base with diagrams.</text>
+<circle cx="31" cy="187" r="5" fill="#3572A5"/>
+<text x="42" y="192" font-family="Times, 'Times New Roman', serif" font-size="14" fill="#59636e" >Python</text>
+</svg>
